@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>손대지 않았는데 폰이 저절로 송금? 원격 조종 보이스피싱의 원리</title>
+<meta name="description" content="범죄 앱이 내 폰을 조종하는 세 개의 문과, 그 문을 닫는 법.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="원리잇">
+<meta property="og:title" content="손대지 않았는데 폰이 저절로 송금? 원격 조종 보이스피싱의 원리">
+<meta property="og:description" content="범죄 앱이 내 폰을 조종하는 세 개의 문과, 그 문을 닫는 법.">
+<meta property="og:image" content="https://i.ytimg.com/vi/8DrKjAkejts/maxresdefault.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://goshawk88.github.io/wonriit/ep01/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0F1B2D;color:#F3F6FB;
+font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;text-align:center}
+*{box-sizing:border-box} .w{padding:28px;width:100%;max-width:440px} img{width:100%;border-radius:14px} h1{font-size:20px;line-height:1.4;margin:18px 0 8px;word-break:keep-all}
+p{color:#A9B8CD;font-size:15px;line-height:1.5} a.b{display:block;margin:12px 0;padding:15px;border-radius:12px;font-weight:800;text-decoration:none;font-size:17px}
+.y{background:#FFC83D;color:#10213A} .g{background:rgba(255,255,255,.1);color:#F3F6FB}
+</style></head><body><div class="w">
+<img src="https://i.ytimg.com/vi/8DrKjAkejts/maxresdefault.jpg" alt="">
+<h1>손대지 않았는데 폰이 저절로 송금? 원격 조종 보이스피싱의 원리</h1>
+<a class="b y" id="app" href="https://www.youtube.com/watch?v=8DrKjAkejts">유튜브 앱으로 보기</a>
+<a class="b g" href="https://www.youtube.com/watch?v=8DrKjAkejts">브라우저로 보기</a>
+<p id="tip"></p>
+</div>
+<script>
+(function(){
+  var ua = navigator.userAgent || "", kakao = /KAKAOTALK/i.test(ua), and = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua);
+  var yt = "https://www.youtube.com/watch?v=8DrKjAkejts", intent = "intent://www.youtube.com/watch?v=8DrKjAkejts#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8DrKjAkejts;end", ext = "kakaotalk://web/openExternal?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8DrKjAkejts";
+  var app = document.getElementById("app"), tip = document.getElementById("tip");
+  if (and) app.href = intent;
+  else if (ios) app.href = kakao ? ext : yt;
+  if (kakao) {
+    tip.textContent = and ? "열리지 않으면 오른쪽 아래 ⋮ → '다른 브라우저로 열기'를 눌러 주세요."
+                          : "열리지 않으면 아래 공유 버튼 → 'Safari로 열기'를 눌러 주세요.";
+    location.href = and ? intent : (ios ? ext : yt);
+  } else {
+    location.replace(yt);
+  }
+})();
+</script>
+</body></html>
